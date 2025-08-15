@@ -1,0 +1,258 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;200;300;400;500;600;700;800;900&family=Noto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: theme('colors.dark-grey');
+    background-color: theme('colors.white');
+    line-height: 1.6;
+  }
+  
+  /* Typography Scale */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    color: theme('colors.dark-grey');
+    line-height: 1.2;
+  }
+  
+  h1 {
+    font-size: theme('fontSize.display-lg');
+    font-weight: 800;
+  }
+  
+  h2 {
+    font-size: theme('fontSize.display-md');
+    font-weight: 700;
+  }
+  
+  h3 {
+    font-size: theme('fontSize.heading-xl');
+    font-weight: 600;
+  }
+  
+  h4 {
+    font-size: theme('fontSize.heading-lg');
+    font-weight: 600;
+  }
+  
+  h5 {
+    font-size: theme('fontSize.heading-md');
+    font-weight: 500;
+  }
+  
+  h6 {
+    font-size: theme('fontSize.heading-sm');
+    font-weight: 500;
+  }
+  
+  p {
+    font-size: theme('fontSize.body-md');
+    color: theme('colors.light-gray');
+    line-height: 1.6;
+  }
+  
+  /* Links */
+  a {
+    color: theme('colors.royal-blue');
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+  }
+  
+  a:hover {
+    color: theme('colors.accent-blue');
+  }
+}
+
+@layer components {
+  /* Button System */
+  .btn-primary {
+    @apply bg-royal-blue text-white px-6 py-3 rounded-lg font-semibold hover:bg-accent-blue transition-all duration-300 shadow-soft hover:shadow-medium;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-royal-blue border-2 border-royal-blue px-6 py-3 rounded-lg font-semibold hover:bg-royal-blue hover:text-white transition-all duration-300 shadow-soft hover:shadow-medium;
+  }
+  
+  .btn-ghost {
+    @apply bg-transparent text-royal-blue px-6 py-3 rounded-lg font-semibold hover:bg-royal-blue/10 transition-all duration-300;
+  }
+  
+  .btn-small {
+    @apply px-4 py-2 text-sm;
+  }
+  
+  .btn-large {
+    @apply px-8 py-4 text-lg;
+  }
+  
+  /* Card System */
+  .card {
+    @apply bg-white rounded-2xl shadow-soft border border-neutral-100 p-6;
+  }
+  
+  .card-hover {
+    @apply card hover:shadow-medium transition-all duration-300;
+  }
+  
+  .card-elevated {
+    @apply bg-white rounded-2xl shadow-medium border border-neutral-100 p-6;
+  }
+  
+  /* Layout Components */
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 lg:py-24;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+  
+  .container-narrow {
+    @apply max-w-4xl mx-auto;
+  }
+  
+  .container-wide {
+    @apply max-w-7xl mx-auto;
+  }
+  
+  /* Text Utilities */
+  .text-display {
+    @apply font-bold text-dark-grey;
+  }
+  
+  .text-heading {
+    @apply font-semibold text-dark-grey;
+  }
+  
+  .text-body {
+    @apply font-normal text-light-gray;
+  }
+  
+  .text-caption {
+    @apply font-normal text-light-gray text-sm;
+  }
+  
+  /* Spacing System */
+  .space-section {
+    @apply py-16 lg:py-24;
+  }
+  
+  .space-component {
+    @apply py-8 lg:py-12;
+  }
+  
+  .space-element {
+    @apply py-4 lg:py-6;
+  }
+  
+  /* Animation utilities */
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Form Elements */
+  .input {
+    @apply w-full px-4 py-3 border border-neutral-200 rounded-lg focus:ring-2 focus:ring-royal-blue focus:border-transparent transition-all duration-300;
+  }
+  
+  .input-error {
+    @apply border-red-500 focus:ring-red-500;
+  }
+  
+  .input-success {
+    @apply border-green-500 focus:ring-green-500;
+  }
+  
+  /* Navigation */
+  .nav-link {
+    @apply text-light-gray hover:text-royal-blue font-medium transition-colors duration-300;
+  }
+  
+  .nav-link-active {
+    @apply text-royal-blue font-semibold;
+  }
+  
+  /* Badge System */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  
+  .badge-primary {
+    @apply bg-royal-blue/10 text-royal-blue;
+  }
+  
+  .badge-secondary {
+    @apply bg-accent-blue/10 text-accent-blue;
+  }
+  
+  .badge-neutral {
+    @apply bg-neutral-100 text-neutral-600;
+  }
+  
+  /* Icon System */
+  .icon-sm {
+    @apply w-4 h-4;
+  }
+  
+  .icon-md {
+    @apply w-6 h-6;
+  }
+  
+  .icon-lg {
+    @apply w-8 h-8;
+  }
+  
+  .icon-xl {
+    @apply w-12 h-12;
+  }
+  
+  /* Grid System */
+  .grid-auto-fit {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8;
+  }
+  
+  .grid-auto-fill {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6;
+  }
+  
+  /* Background Patterns */
+  .bg-pattern-dots {
+    background-image: radial-gradient(circle, theme('colors.neutral.300') 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  
+  .bg-pattern-grid {
+    background-image: linear-gradient(theme('colors.neutral.200') 1px, transparent 1px),
+                      linear-gradient(90deg, theme('colors.neutral.200') 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}

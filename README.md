@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kaizen Digital - Company Profile Website
 
-## Getting Started
+A modern, responsive company profile website for a digital services agency built with Next.js, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## 🚀 Features
+
+- **Modern Design**: Clean, minimalist design inspired by modern agency websites
+- **Fully Responsive**: Optimized for mobile, tablet, and desktop devices
+- **Interactive Components**: Smooth animations and interactive FAQ accordion
+- **Performance Optimized**: Built with Next.js for optimal performance
+- **TypeScript**: Full TypeScript support for better development experience
+- **Tailwind CSS**: Utility-first CSS framework for rapid styling
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js (Pages Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Heroicons & React Icons
+- **Fonts**: Inter & Poppins (Google Fonts)
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # React components
+│   ├── Header.tsx      # Navigation header
+│   ├── Hero.tsx        # Hero section
+│   ├── Services.tsx    # Services grid
+│   ├── Collaboration.tsx # Collaboration section
+│   ├── Stats.tsx       # Statistics section
+│   ├── Portfolio.tsx   # Portfolio projects
+│   ├── FAQ.tsx         # FAQ accordion
+│   └── Footer.tsx      # Footer section
+├── pages/              # Next.js pages
+│   ├── _app.tsx        # App wrapper
+│   └── index.tsx       # Home page
+└── styles/             # Global styles
+    └── globals.css     # Global CSS with Tailwind
+```
+
+## 🎨 Design Features
+
+- **Color Palette**: White (#FFFFFF), Black (#000000), Soft Gray (#F5F5F5), Dark Gray (#1F2937)
+- **Typography**: Inter for body text, Poppins for headings
+- **Layout**: Clean, spacious design with proper visual hierarchy
+- **Components**: Modular, reusable components with consistent styling
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <repository-url>
+cd kaizen
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 📱 Responsive Design
 
-To learn more about Next.js, take a look at the following resources:
+The website is fully responsive with breakpoints:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Mobile**: < 768px
+- **Tablet**: 768px - 1024px
+- **Desktop**: > 1024px
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Sections
 
-## Deploy on Vercel
+1. **Header/Navbar**: Sticky navigation with mobile menu
+2. **Hero Section**: Main headline with CTA buttons
+3. **Services**: 6 service cards in a responsive grid
+4. **Collaboration**: Team collaboration section with highlight boxes
+5. **Stats**: Key statistics display
+6. **Portfolio**: Project showcase grid
+7. **FAQ**: Interactive accordion with React state
+8. **Footer**: CTA section with social links
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔧 Customization
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Colors
+
+Update the color scheme in `tailwind.config.js` and component files.
+
+### Content
+
+Modify the content in each component file to match your business needs.
+
+### Images
+
+Replace placeholder images with actual project images and team photos.
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
+
+## 📞 Support
+
+For support or questions, please contact the development team.
